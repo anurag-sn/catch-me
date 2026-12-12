@@ -1,13 +1,8 @@
-# OVERDRIVE 11
-
+# NEON RUSHER OR CATCHME IF YOU CAN
 A neon arcade shooter for pygame. Everything is generated in code: graphics, particles and the chiptune soundtrack. There are no image or sound files.
 
 ## Run
-
-```
-pip install -r requirements.txt
-python main.py
-```
+Just extract the index.zip, there is the source code of the game inside the src.tar.gz and run main.py
 
 ## Controls
 
